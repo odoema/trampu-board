@@ -127,7 +127,7 @@
       }
     ]
   },
-  "updated_at": "2026-11-30T00:13:23+00:00",
+  "updated_at": "2026-11-30T08:25:23+00:00",
   "marketing": {
     "campaigns": [
       {
@@ -145,12 +145,26 @@
         "joined": 0
       },
       {
+        "id": "TRAMPU 90-Day Growth \u2014 Make the Next Journey Shared 13",
+        "subject": "",
+        "cta_url": "",
+        "broadcast_id": "8d56baf2-e244-439f-abba-ed2b5d675f47",
+        "status": "scheduled",
+        "sent": false,
+        "sent_count": 0,
+        "delivered": 0,
+        "opened": 0,
+        "clicked": 0,
+        "unique_clicked": 0,
+        "joined": 0
+      },
+      {
         "id": "TRAMPU 90-Day Growth \u2014 Confirm the Shared Journey 12",
         "subject": "",
         "cta_url": "",
         "broadcast_id": "246e6923-3b93-40af-8143-d7fc6131cf44",
-        "status": "scheduled",
-        "sent": false,
+        "status": "sent",
+        "sent": true,
         "sent_count": 0,
         "delivered": 0,
         "opened": 0,
