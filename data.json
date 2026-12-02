@@ -34,14 +34,14 @@
     "sent": 590,
     "unique_opened": 0,
     "unique_clicked": 0,
-    "unsubscribed": 4,
+    "unsubscribed": 3,
     "complained": 0,
     "suppressed": 6,
     "delivery_rate": 98.47,
     "open_rate": 0.0,
     "click_rate": 0.0,
     "bounce_rate": 1.53,
-    "unsubscribe_rate": 0.69,
+    "unsubscribe_rate": 0.52,
     "complaint_rate": 0.0,
     "window_days": 7,
     "by_broadcast": [
@@ -124,30 +124,10 @@
         "bounce_rate": 0,
         "unsubscribe_rate": 0,
         "complaint_rate": 0
-      },
-      {
-        "broadcast_id": "b6a29bdf-ae37-4ac8-bf8d-4ca2fec2809a",
-        "broadcast_name": "TRAMPU 90-Day Growth \u2014 Shared Journey 03",
-        "sent": 0,
-        "delivered": 0,
-        "bounced": 0,
-        "opened": 0,
-        "unique_opened": 0,
-        "clicked": 0,
-        "unique_clicked": 0,
-        "unsubscribed": 1,
-        "complained": 0,
-        "suppressed": 0,
-        "delivery_rate": 0,
-        "open_rate": 0,
-        "click_rate": 0,
-        "bounce_rate": 0,
-        "unsubscribe_rate": 0,
-        "complaint_rate": 0
       }
     ]
   },
-  "updated_at": "2026-12-01T11:49:26+00:00",
+  "updated_at": "2026-12-02T10:51:39+00:00",
   "marketing": {
     "campaigns": [
       {
@@ -165,12 +145,26 @@
         "joined": 0
       },
       {
+        "id": "TRAMPU 90-Day Growth \u2014 Confirm the Shared Ride Details 14",
+        "subject": "",
+        "cta_url": "",
+        "broadcast_id": "f0c2b6cc-a8e3-45c2-a9e8-38a92e4f9556",
+        "status": "scheduled",
+        "sent": false,
+        "sent_count": 0,
+        "delivered": 0,
+        "opened": 0,
+        "clicked": 0,
+        "unique_clicked": 0,
+        "joined": 0
+      },
+      {
         "id": "TRAMPU 90-Day Growth \u2014 Make the Next Journey Shared 13",
         "subject": "",
         "cta_url": "",
         "broadcast_id": "8d56baf2-e244-439f-abba-ed2b5d675f47",
-        "status": "scheduled",
-        "sent": false,
+        "status": "sent",
+        "sent": true,
         "sent_count": 0,
         "delivered": 0,
         "opened": 0,
