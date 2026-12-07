@@ -127,7 +127,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-06T23:21:30+00:00",
+  "updated_at": "2026-12-07T08:08:02+00:00",
   "marketing": {
     "campaigns": [
       {
@@ -149,8 +149,8 @@
         "subject": "",
         "cta_url": "",
         "broadcast_id": "7340cf80-f439-4ea5-b75f-413edd54fffa",
-        "status": "scheduled",
-        "sent": false,
+        "status": "sent",
+        "sent": true,
         "sent_count": 0,
         "delivered": 0,
         "opened": 0,
